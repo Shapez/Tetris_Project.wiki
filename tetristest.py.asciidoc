@@ -1,1 +1,1 @@
-tetristest.py is the original script for shapes working totally legit software app. Currently it looks like this: !https://imgur.com/a/PX7uK! when ran
+tetristest.py is the original script for shapes working totally legit software app. Currently it looks like this: https://imgur.com/a/PX7uK when ran
