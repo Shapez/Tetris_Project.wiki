@@ -1,1 +1,5 @@
 __Welcome to the Tetris_Project wiki!__
+
+This wiki will help keep info about the Tetris_Project organized.
+
+The Tetris_project repo keeps track of sp0ke and shapes' scripts and other files needed to run their apps.
